@@ -51,8 +51,6 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
 	```bat
 	pip install [package from the requirements list below]==[required version]
 	```
- 
-	_(Note: Python does not need to be installed using pip)_
 
 4. Create a `.env` file containing the following:
 	- `FRACTALTHORNS_USER_AGENT`: The user agent to display when making requests (e.g.: `"Fractal-RHOMB"`).
