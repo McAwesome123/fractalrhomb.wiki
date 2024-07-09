@@ -1,0 +1,69 @@
+## Setup
+
+(Note: The commands listed may or may not be incorrect. I am not a Linux user.)
+
+This project uses Python 3.12, which can be downloaded from [here](https://www.python.org/downloads/).
+
+**Note!** The below instructions assume your Python installation can be found under `PATH`. \
+If it is not, open a command prompt and use this before following the instructions below (if the location of your Python install is different, you will need to change the paths):
+
+```bash
+export PATH=/usr/bin/python3:/usr/lib/python3/dist-packages:$PATH
+```
+
+Afterwards, run the script and/or commands using this command prompt window. If you close it, you will need to enter the above command again.
+
+You can use the following command to view what version of Python you have:
+
+```bash
+python3 -V
+```
+
+### Option 1 (Automatic):
+
+1. Run `./setup`
+2. Verify there are no errors
+
+Note: The script will not clear an existing `.venv`. If a `.env` file already exists, it will attempt to rename it to `.env.bak`. If that file already exists, you may be prompted to overwrite it. Choosing no will not stop it from overwriting the `.env` file.
+
+### Option 2 (Manual):
+
+(The below commands assume you are running them from the repository's root directory. If you are not, change the paths to lead to the directory.)
+
+1. Create a virtual environment
+	
+ 	```bash
+  	python3 -m venv .venv
+	```
+  
+2. Activate the virtual environment
+
+	```bash
+	source .venv/bin/activate
+	```
+ 
+3. Install the required packages
+	
+ 	```bat
+	pip install -r requirements.txt
+	```
+ 
+	**OR**
+   
+	```bat
+	pip install [package from the requirements list below]==[required version]
+	```
+
+4. Create a `.env` file containing the following:
+	- `FRACTALTHORNS_USER_AGENT`: The user agent to display when making requests (e.g.: `"Fractal-RHOMB"`).
+
+## Requirements
+
+- [Requests (2.32.3)](https://pypi.org/project/requests/2.32.3/)
+- [Discord.py (2.4.0)](https://pypi.org/project/discord.py/2.4.0/)
+- [Pillow (10.4.0)](https://pypi.org/project/pillow/10.4.0/)
+- [Python-dotenv (1.0.1)](https://pypi.org/project/python-dotenv/1.0.1/)
+
+	_(and any dependencies for the above)_
+
+Newer versions may be used as long as they are backward compatible. Older versions may have incorrect behaviour or break entirely.
