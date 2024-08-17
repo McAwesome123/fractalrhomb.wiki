@@ -54,12 +54,15 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
 
 4. Create a `.env` file containing the following:
 	- `FRACTALTHORNS_USER_AGENT`: The user agent to display when making requests (e.g.: `"Fractal-RHOMB"`).
+	- `DISCORD_BOT_TOKEN`: The bot token to use (e.g.: `"MTI3NDQ1MzU3ODgxNTI0NjQ1Ng.GunicA.M8NJF5U5rO67b88NA4FioSL5IR-5Dd80ntuuyI"`).
+	- `FORCE_PURGE_ALLOWED`: User IDs that are allowed to force purge (you'll probably want to add your own here) (e.g.: `["643945264868098049", "1094517382782926858"]`)
 
 ## Requirements
 
-- [Requests (2.32.3)](https://pypi.org/project/requests/2.32.3/)
-- [Discord.py (2.4.0)](https://pypi.org/project/discord.py/2.4.0/)
+- [Aiofiles (24.1.0)](https://pypi.org/project/aiofiles/24.1.0/)
+- [Aiohttp (3.10.3)](https://pypi.org/project/aiohttp/3.10.3/)
 - [Pillow (10.4.0)](https://pypi.org/project/pillow/10.4.0/)
+- [Py-cord (2.6.0)](https://pypi.org/project/py-cord/2.6.0/)
 - [Python-dotenv (1.0.1)](https://pypi.org/project/python-dotenv/1.0.1/)
 
 	_(and any dependencies for the above)_
