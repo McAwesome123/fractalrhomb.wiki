@@ -54,7 +54,7 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
 
 4. Create a `.env` file containing the following:
 	- `FRACTALTHORNS_USER_AGENT`: The user agent to display when making requests (e.g.: `"Fractal-RHOMB"`).
-	- `DISCORD_BOT_TOKEN`: The bot token to use (e.g.: `"MTI3NDQ1MzU3ODgxNTI0NjQ1Ng.GunicA.M8NJF5U5rO67b88NA4FioSL5IR-5Dd80ntuuyI"`).
+	- `DISCORD_BOT_TOKEN`: The bot token to use (should look something like: `"MTI3NDQ1MzU3ODgxNTI0NjQ1Ng.GunicA.M8NJF5U5rO67b88NA4FioSL5IR-5Dd80ntuuyI"`).
 	- `FORCE_PURGE_ALLOWED`: User IDs that are allowed to force purge (you'll probably want to add your own here) (e.g.: `["643945264868098049", "1094517382782926858"]`)
 
 ## Requirements
