@@ -21,6 +21,7 @@ python -V
 
 1. Run the `setup.bat`
 2. Verify there are no errors
+3. Replace the value of `DISCORD_BOT_TOKEN` in `.env` with a valid bot token
 
 Note: The script will not clear an existing `.venv`. If a `.env` file already exists, it will attempt to rename it to `.env.bak`. If that file already exists, you will be prompted to overwrite it. Choosing no will not stop it from overwriting the `.env` file.
 
@@ -56,6 +57,9 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
 	- `FRACTALTHORNS_USER_AGENT`: The user agent to display when making requests (e.g.: `"Fractal-RHOMB"`).
 	- `DISCORD_BOT_TOKEN`: The bot token to use (should look something like: `"MTI3NDQ1MzU3ODgxNTI0NjQ1Ng.GunicA.M8NJF5U5rO67b88NA4FioSL5IR-5Dd80ntuuyI"`).
 	- `FORCE_PURGE_ALLOWED`: User IDs that are allowed to force purge (you'll probably want to add your own here) (e.g.: `["643945264868098049", "1094517382782926858"]`)
+
+### Optional
+You can add `SAY_COMMAND_ALLOWED` and/or `STATUS_COMMAND_ALLOWED` to the `.env` file to allow using the `-say <channel id> <message>` and `-status <custom status | "clear">` commands. Expected format is the same as `FORCE_PURGE_ALLOWED`.
 
 ## Requirements
 
