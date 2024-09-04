@@ -60,7 +60,7 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
 
 ### Optional
 - You can add `SAY_COMMAND_ALLOWED` and/or `STATUS_COMMAND_ALLOWED` to the `.env` file to allow using the `-say <channel id> <message>` and `-status <custom status | "clear">` commands. Expected format is the same as `FORCE_PURGE_ALLOWED`.
-- You can add `NXEYE_EMOJI`, `NSIRP_EMOJIS`, and `LOOK2_EMOJI` to the environment variables to make the bot use emojis. You can add emojis to a bot from `https://discord.com/developers/applications/<app id>/emojis`. Expected values are one or more emojis, obtained from the "copy markdown" button on that page (though it could also just be text). To keep the formatting consistent, `NSIRP_EMOJIS` should include a `> ` at the start.
+- You can add `NXEYE_EMOJI`, `NSIRP_EMOJI`, and `LOOK2_EMOJI` to the environment variables to make the bot use emojis. You can add emojis to a bot from `https://discord.com/developers/applications/<app id>/emojis`. Expected values are one or more emojis, obtained from the "copy markdown" button on that page (though it could also just be text). To keep the formatting consistent, `NSIRP_EMOJI` should include a `> ` at the start.
 
 ## Requirements
 
