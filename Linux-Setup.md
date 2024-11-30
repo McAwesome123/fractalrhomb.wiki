@@ -67,12 +67,12 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
 ## Requirements
 
 - [Aiofiles (24.1.0)](https://pypi.org/project/aiofiles/24.1.0/)
-- [Aiohttp (3.10.3)](https://pypi.org/project/aiohttp/3.10.3/)
+- [Aiohttp (3.11.8)](https://pypi.org/project/aiohttp/3.11.8/)
 - [Aiohttp-sse-client2 (0.3.0)](https://pypi.org/project/aiohttp-sse-client2/0.3.0/)
 - [Pillow (10.4.0)](https://pypi.org/project/pillow/10.4.0/)
-- [Py-cord (2.6.0)](https://pypi.org/project/py-cord/2.6.0/)
+- [Py-cord (2.6.1)](https://pypi.org/project/py-cord/2.6.1/)
 - [Python-dotenv (1.0.1)](https://pypi.org/project/python-dotenv/1.0.1/)
-- [RapidFuzz (3.10.0)](https://pypi.org/project/RapidFuzz/3.10.0/)
+- [RapidFuzz (3.10.1)](https://pypi.org/project/RapidFuzz/3.10.1/)
 
 	_(and any dependencies for the above)_
 
