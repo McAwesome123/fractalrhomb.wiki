@@ -76,6 +76,7 @@ Note: The script will not clear an existing `.venv`. If a `.env` file already ex
   - `LOG_FILE_INTERVAL` controls the length of the interval (default: 1).
   - `LOG_FILE_BACKUP_COUNT` controls how many old log files are kept (default: 7).
   - `LOG_FILE_AT_TIME` controls at what time the roll over occurs if the interval type is a weekday or midnight, in ISO 8601 format (with Z for UTC time or no Z for local time; offset is (probably) ignored) (default: "00:00:00Z").
+  - The logger can be customized further through command line arguments, run the script with `-h` for more info.
 - You can add an `aetol` directory to the root, along with `particle_dictionary.tsv`, `word_dictionary.tsv`, and `idiom_dictionary.tsv` inside of it in order to enable access to the Aetol commands. Particles should have the format: `name`, `meaning`, `as verb`, `as noun`, `notes`, `category`; words should have the format: `name`, `meaning`, `as verb`, `as noun`, `formation`, `category`; and idioms should have the format: `name`, `meaning`. Including these as a header is also required.
 
 ## Requirements
