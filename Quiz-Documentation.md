@@ -83,7 +83,7 @@ A condition for something that needs to be fulfilled.
   - If set to an array of strings, each named variable is shown at the end of the quiz. If set to an array of strings in the quiz as well, these variables are appended.
 - **requirements** _\<array of [[Requirement|Quiz-Documentation#Requirement]] (optional)\>_ - A list of requirements that must be fulfilled for the result to be eligible.
 
-## Quiz Instance Methods
+## Instance Methods
 
 Various methods available in the various quiz objects.
 
