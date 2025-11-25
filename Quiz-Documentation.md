@@ -50,7 +50,7 @@ Effects that affect quiz variables.
 
 - **type** _\<enum (optional)\>_ - Must be one of the following: `ADD` (a + b), `SUB` (a - b), `MULT` (a * b), `DIV` (a / b), `EXP` (a^b), `ROOT` (a^(1/b)), `SET` (a = b). Default is `ADD`.
 - **variable** _\<string\>_ - The variable name that should be changed.
-- **value** _\<number or string\>_ - The value with which the variable should be changed. Can be the name of a variable. If type is set to `DIV` or `ROOT`, the value must not be 0.
+- **value** _\<number | string\>_ - The value with which the variable should be changed. Can be the name of a variable. If type is set to `DIV` or `ROOT`, the value must not be 0.
 - **requirements** _\<array of [[Requirement|Quiz-Documentation#Requirement]] (optional)\>_ - Conditions for the effect to be executed. If defined, the effect will only be executed if ALL requirements evaluate to `true`.
 - **priority** _\<integer (optional)\>_ - The priority for the effect. Higher priority effects are executed first. Effects with the same priority are executed in the order they're defined (e.g: priority 5, question 3 > priority 0, question 1 > priority 0, question 5, effect 1 > priority 0, question 5, effect 2). Default is 0.
 
@@ -67,8 +67,8 @@ A condition for something that needs to be fulfilled.
   - `OR` and `NOR` evaluate as `true` if any or none of the requirements are `true` respectively.
   - `XOR` and `XNOR` evaluate as `true` if an odd or even amount of the requirements are `true` respectively.
 - **comparison** _\<enum (optional)\>_ - Must be one of the following: `EQUAL` (a == b), `NOT_EQUAL` (a != b), `GREATER` (a > b), `GREATER_EQUAL` (a >= b), `LESS` (a < b), `LESS_EQUAL` (a <= b). Required if type is `VARIABLES` or `COUNT`.
-- **variable_left** _\<string or number (optional)\>_ - The left-hand side value. Can be a variable name or a number. Required if type is `VARIABLES`.
-- **variable_right** _\<string or number (optional)\>_ - The right-hand side value. Can be a variable name or a number. Required if type is `VARIABLES`.
+- **variable_left** _\<string | number (optional)\>_ - The left-hand side value. Can be a variable name or a number. Required if type is `VARIABLES`.
+- **variable_right** _\<string | number (optional)\>_ - The right-hand side value. Can be a variable name or a number. Required if type is `VARIABLES`.
 - **requirements**_\<array of [[Requirement|Quiz-Documentation#Requirement]] (optional)\>_ - Requirements to be evaluated. Required if type is `COUNT`, `NOT`, `AND`, `NAND`, `OR`, `NOR`, `XOR`, or `XNOR`.
 - **count** _\<integer (optional)\>_ - Compared with the amount of requirements that evaluate as `true`. Required if type is `COUNT`.
 
