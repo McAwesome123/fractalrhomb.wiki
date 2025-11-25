@@ -15,8 +15,8 @@ The main Quiz object that contains everything. It has the following parameters:
 - **name** _\<string\>_ - The identifying name of the quiz. MUST be unique.
 - **title** _\<string\>_ - The name shown when starting the quiz.
 - **description** _\<string\>_ - The description shown when starting the quiz.
-- **questions** _\<array of [[Question|#Question]]\>_ - The questions that the quiz has. A quiz must contain at least 1 question.
-- **results** _\<array of [[Result|#Result]]\>_ - Possible results from the quiz. A quiz must contain at least 1 result. There should always be at least 1 eligible result, otherwise an error message will be given at runtime. If there are 2 or more eligible results, the result given is always the first in definition order.
+- **questions** _\<array of [[Question|Quiz-Documentation#Question]]\>_ - The questions that the quiz has. A quiz must contain at least 1 question.
+- **results** _\<array of [[Result|Quiz-Documentation#Result]]\>_ - Possible results from the quiz. A quiz must contain at least 1 result. There should always be at least 1 eligible result, otherwise an error message will be given at runtime. If there are 2 or more eligible results, the result given is always the first in definition order.
 - **variables** _\<object (optional)\>_ - Variables and the values they should be set to. Each key should be a string and each value should be a number. Only numeric variables are allowed.
 - **show_variables** _\<array of string | boolean (optional)\>_ - Can be a boolean or an array of variable names to be shown at the end. Default is false.
   - If set to `true` then allows showing variables at the end of the quiz. If set to `true` in the result as well, then all defined variables are shown.
@@ -34,7 +34,7 @@ The main Quiz object that contains everything. It has the following parameters:
 A question within a quiz. Allows for picking one answer.
 
 - **prompt** _\<string\>_ - The prompt shown for the question.
-- **options** _\<array of [[Option|#Option]]\>_ - Possible answers for the question. A question must contain at least 1 option.
+- **options** _\<array of [[Option|Quiz-Documentation#Option]]\>_ - Possible answers for the question. A question must contain at least 1 option.
 - **required** _\<boolean (optional)\>_ - Whether answering the question is required. Default is false.
 
 ### Option
@@ -42,7 +42,7 @@ A question within a quiz. Allows for picking one answer.
 A possible answer for a question.
 
 - **text** _\<string\>_ - The text shown for the option.
-- **effects** _\<array of [[Effect|#Effect]] (optional)\>_ - Effects for picking the option.
+- **effects** _\<array of [[Effect|Quiz-Documentation#Effect]] (optional)\>_ - Effects for picking the option.
 
 ### Effect
 
@@ -51,7 +51,7 @@ Effects that affect quiz variables.
 - **type** _\<enum (optional)\>_ - Must be one of the following: `ADD` (a + b), `SUB` (a - b), `MULT` (a * b), `DIV` (a / b), `EXP` (a^b), `ROOT` (a^(1/b)), `SET` (a = b). Default is `ADD`.
 - **variable** _\<string\>_ - The variable name that should be changed.
 - **value** _\<number or string\>_ - The value with which the variable should be changed. Can be the name of a variable. If type is set to `DIV` or `ROOT`, the value must not be 0.
-- **requirements** _\<array of [[Requirement|#Requirement]] (optional)\>_ - Conditions for the effect to be executed. If defined, the effect will only be executed if ALL requirements evaluate to `true`.
+- **requirements** _\<array of [[Requirement|Quiz-Documentation#Requirement]] (optional)\>_ - Conditions for the effect to be executed. If defined, the effect will only be executed if ALL requirements evaluate to `true`.
 - **priority** _\<integer (optional)\>_ - The priority for the effect. Higher priority effects are executed first. Effects with the same priority are executed in the order they're defined (e.g: priority 5, question 3 > priority 0, question 1 > priority 0, question 5, effect 1 > priority 0, question 5, effect 2). Default is 0.
 
 ### Requirement
@@ -69,7 +69,7 @@ A condition for something that needs to be fulfilled.
 - **comparison** _\<enum (optional)\>_ - Must be one of the following: `EQUAL` (a == b), `NOT_EQUAL` (a != b), `GREATER` (a > b), `GREATER_EQUAL` (a >= b), `LESS` (a < b), `LESS_EQUAL` (a <= b). Required if type is `VARIABLES` or `COUNT`.
 - **variable_left** _\<string or number (optional)\>_ - The left-hand side value. Can be a variable name or a number. Required if type is `VARIABLES`.
 - **variable_right** _\<string or number (optional)\>_ - The right-hand side value. Can be a variable name or a number. Required if type is `VARIABLES`.
-- **requirements**_\<array of [[Requirement|#Requirement]] (optional)\>_ - Requirements to be evaluated. Required if type is `COUNT`, `NOT`, `AND`, `NAND`, `OR`, `NOR`, `XOR`, or `XNOR`.
+- **requirements**_\<array of [[Requirement|Quiz-Documentation#Requirement]] (optional)\>_ - Requirements to be evaluated. Required if type is `COUNT`, `NOT`, `AND`, `NAND`, `OR`, `NOR`, `XOR`, or `XNOR`.
 - **count** _\<integer (optional)\>_ - Compared with the amount of requirements that evaluate as `true`. Required if type is `COUNT`.
 
 ### Result
@@ -81,7 +81,7 @@ A condition for something that needs to be fulfilled.
   - If set to `true` then allows showing variables at the end of the quiz. If set to `true` in the quiz as well, then all defined variables are shown.
   - If set to `false` then prevents showing variables at the end of the quiz. This cannot be overridden.
   - If set to an array of strings, each named variable is shown at the end of the quiz. If set to an array of strings in the quiz as well, these variables are appended.
-- **requirements** _\<array of [[Requirement|#Requirement]] (optional)\>_ - A list of requirements that must be fulfilled for the result to be eligible.
+- **requirements** _\<array of [[Requirement|Quiz-Documentation#Requirement]] (optional)\>_ - A list of requirements that must be fulfilled for the result to be eligible.
 
 ## Quiz Instance Methods
 
